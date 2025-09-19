@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1758028875 source:c:\users\dell\desktop\project_final\final_project\main.c
+	<stdio.h>
+	<ctype.h>
+	<stdlib.h>
+
